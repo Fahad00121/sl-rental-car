@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Upload folders (keep structure only)
+uploads/cars/
+uploads/banners/
+uploads/backgrounds/
+uploads/hero/
+uploads/temp/
